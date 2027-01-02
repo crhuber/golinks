@@ -3,9 +3,6 @@
 # Docs: https://gh.io/actions-lockfile
 version: 'v0.0.3'
 workflows:
-    '.github/workflows/codeql-analysis.yml':
-        - 'actions/checkout@v7.0.1'
-        - 'github/codeql-action@v2'
     '.github/workflows/lockfile.yml':
         - 'actions/checkout@v7.0.1'
     '.github/workflows/release.yaml':
@@ -23,11 +20,6 @@ dependencies:
         commit: 'sha1-d8cbb8045d7f43706b9177cceb36c1f91a6644d5'
         owner_id: 44036562
         repo_id: 192624594
-    'github/codeql-action@v2':
-        ref: 'v2'
-        commit: 'sha1-b8d3b6e8af63cde30bdc382c0bc28114f4346c88'
-        owner_id: 9919
-        repo_id: 259445878
     'goreleaser/goreleaser-action@v7.3.0':
         ref: 'v7.3.0'
         commit: 'sha1-a4f02ab5355a589de60d917a659ce617ed19b3de'
